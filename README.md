@@ -6,7 +6,7 @@ Subscribe to the [RSS feed](https://tsoding.github.io/playlist/rss.xml) to get n
 
 ## Tracks
 
-There are currently **301** tracks in the playlist.
+There are currently **313** tracks in the playlist.
 
 |Thumbnail|Title|
 |---|---|
@@ -287,6 +287,18 @@ There are currently **301** tracks in the playlist.
 |[![thumbnail](images/795be991ada549c5.png)](https://omnicorum.bandcamp.com/track/drifter)|[Omnicorum - Drifter](https://omnicorum.bandcamp.com/track/drifter)|
 |[![thumbnail](images/795be991ada549c5.png)](https://omnicorum.bandcamp.com/track/ocean-spray)|[Omnicorum - Ocean Spray](https://omnicorum.bandcamp.com/track/ocean-spray)|
 |[![thumbnail](images/795be991ada549c5.png)](https://omnicorum.bandcamp.com/track/late-night-arcade-2026)|[Omnicorum - Late Night Arcade 2026](https://omnicorum.bandcamp.com/track/late-night-arcade-2026)|
+|[![thumbnail](images/b6d452920c38acd9.png)](https://xyce.bandcamp.com/track/la-cherie)|[xyce - la cherie](https://xyce.bandcamp.com/track/la-cherie)|
+|[![thumbnail](images/b6d452920c38acd9.png)](https://xyce.bandcamp.com/track/chicago)|[xyce - chicago](https://xyce.bandcamp.com/track/chicago)|
+|[![thumbnail](images/b6d452920c38acd9.png)](https://xyce.bandcamp.com/track/nos-petites-femmes)|[xyce - nos petites femmes](https://xyce.bandcamp.com/track/nos-petites-femmes)|
+|[![thumbnail](images/b6d452920c38acd9.png)](https://xyce.bandcamp.com/track/wiggle)|[xyce - wiggle](https://xyce.bandcamp.com/track/wiggle)|
+|[![thumbnail](images/b6d452920c38acd9.png)](https://xyce.bandcamp.com/track/ruine)|[xyce - ruine](https://xyce.bandcamp.com/track/ruine)|
+|[![thumbnail](images/b6d452920c38acd9.png)](https://xyce.bandcamp.com/track/dans-un-funk)|[xyce - dans un funk](https://xyce.bandcamp.com/track/dans-un-funk)|
+|[![thumbnail](images/b6d452920c38acd9.png)](https://xyce.bandcamp.com/track/coureur-iii)|[xyce - coureur III](https://xyce.bandcamp.com/track/coureur-iii)|
+|[![thumbnail](images/b6d452920c38acd9.png)](https://xyce.bandcamp.com/track/sourire-ft-malmen)|[malmen, xyce - sourire ft. malmen](https://xyce.bandcamp.com/track/sourire-ft-malmen)|
+|[![thumbnail](images/b6d452920c38acd9.png)](https://xyce.bandcamp.com/track/cession)|[xyce - cession](https://xyce.bandcamp.com/track/cession)|
+|[![thumbnail](images/b6d452920c38acd9.png)](https://xyce.bandcamp.com/track/cerices)|[xyce - cerices](https://xyce.bandcamp.com/track/cerices)|
+|[![thumbnail](images/b6d452920c38acd9.png)](https://xyce.bandcamp.com/track/nova-ft-radix)|[radix, xyce - nova ft. radix](https://xyce.bandcamp.com/track/nova-ft-radix)|
+|[![thumbnail](images/b6d452920c38acd9.png)](https://xyce.bandcamp.com/track/sous-marin)|[xyce - sous marin](https://xyce.bandcamp.com/track/sous-marin)|
 |[![thumbnail](images/055430e91302b269.png)](https://nu11.bandcamp.com/track/cant-stop-me)|[nu11 - Can't Stop Me](https://nu11.bandcamp.com/track/cant-stop-me)|
 |[![thumbnail](images/055430e91302b269.png)](https://nu11.bandcamp.com/track/hyper-ultra-overdrive)|[nu11 - Hyper Ultra Overdrive](https://nu11.bandcamp.com/track/hyper-ultra-overdrive)|
 |[![thumbnail](images/055430e91302b269.png)](https://nu11.bandcamp.com/track/burning-hot-in-freezing-cold)|[nu11 - Burning Hot in Freezing Cold](https://nu11.bandcamp.com/track/burning-hot-in-freezing-cold)|
@@ -313,4 +325,4 @@ There are currently **301** tracks in the playlist.
 |[![thumbnail](images/dea0881517a0abb0.png)](https://pilotredsun.bandcamp.com/track/thanks)|[pilotredsun - thanks](https://pilotredsun.bandcamp.com/track/thanks)|
 
 
-Updated at **22 November 2026, 22:14:05 UTC**.
+Updated at **5 December 2026, 11:51:53 UTC**.
