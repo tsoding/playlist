@@ -6,7 +6,7 @@ Subscribe to the [RSS feed](https://tsoding.github.io/playlist/rss.xml) to get n
 
 ## Tracks
 
-There are currently **313** tracks in the playlist.
+There are currently **333** tracks in the playlist.
 
 |Thumbnail|Title|
 |---|---|
@@ -299,6 +299,26 @@ There are currently **313** tracks in the playlist.
 |[![thumbnail](images/b6d452920c38acd9.png)](https://xyce.bandcamp.com/track/cerices)|[xyce - cerices](https://xyce.bandcamp.com/track/cerices)|
 |[![thumbnail](images/b6d452920c38acd9.png)](https://xyce.bandcamp.com/track/nova-ft-radix)|[radix, xyce - nova ft. radix](https://xyce.bandcamp.com/track/nova-ft-radix)|
 |[![thumbnail](images/b6d452920c38acd9.png)](https://xyce.bandcamp.com/track/sous-marin)|[xyce - sous marin](https://xyce.bandcamp.com/track/sous-marin)|
+|[![thumbnail](images/4dea4fffcdf5c6d9.png)](https://xyce.bandcamp.com/track/suaire-de-turin)|[xyce - suaire de turin](https://xyce.bandcamp.com/track/suaire-de-turin)|
+|[![thumbnail](images/4dea4fffcdf5c6d9.png)](https://xyce.bandcamp.com/track/attente)|[xyce - attente](https://xyce.bandcamp.com/track/attente)|
+|[![thumbnail](images/4dea4fffcdf5c6d9.png)](https://xyce.bandcamp.com/track/fleurs-color-es)|[xyce - fleurs colorées](https://xyce.bandcamp.com/track/fleurs-color-es)|
+|[![thumbnail](images/4dea4fffcdf5c6d9.png)](https://xyce.bandcamp.com/track/semble-gel)|[xyce - semble gelé](https://xyce.bandcamp.com/track/semble-gel)|
+|[![thumbnail](images/4dea4fffcdf5c6d9.png)](https://xyce.bandcamp.com/track/nouveaux-trous)|[xyce - nouveaux trous](https://xyce.bandcamp.com/track/nouveaux-trous)|
+|[![thumbnail](images/4dea4fffcdf5c6d9.png)](https://xyce.bandcamp.com/track/nullit)|[xyce - nullité](https://xyce.bandcamp.com/track/nullit)|
+|[![thumbnail](images/4dea4fffcdf5c6d9.png)](https://xyce.bandcamp.com/track/communards)|[xyce - communards](https://xyce.bandcamp.com/track/communards)|
+|[![thumbnail](images/4dea4fffcdf5c6d9.png)](https://xyce.bandcamp.com/track/aube)|[xyce - aube](https://xyce.bandcamp.com/track/aube)|
+|[![thumbnail](images/4dea4fffcdf5c6d9.png)](https://xyce.bandcamp.com/track/mykonos)|[xyce - mykonos](https://xyce.bandcamp.com/track/mykonos)|
+|[![thumbnail](images/4dea4fffcdf5c6d9.png)](https://xyce.bandcamp.com/track/mirage)|[xyce - mirage](https://xyce.bandcamp.com/track/mirage)|
+|[![thumbnail](images/4dea4fffcdf5c6d9.png)](https://xyce.bandcamp.com/track/couleurs)|[xyce - couleurs](https://xyce.bandcamp.com/track/couleurs)|
+|[![thumbnail](images/4dea4fffcdf5c6d9.png)](https://xyce.bandcamp.com/track/ch-teau-fant-me)|[xyce - château fantôme](https://xyce.bandcamp.com/track/ch-teau-fant-me)|
+|[![thumbnail](images/4dea4fffcdf5c6d9.png)](https://xyce.bandcamp.com/track/cups)|[xyce - cups](https://xyce.bandcamp.com/track/cups)|
+|[![thumbnail](images/4dea4fffcdf5c6d9.png)](https://xyce.bandcamp.com/track/metal)|[xyce - metal](https://xyce.bandcamp.com/track/metal)|
+|[![thumbnail](images/4dea4fffcdf5c6d9.png)](https://xyce.bandcamp.com/track/brainfart-spandex)|[xyce - brainfart spandex](https://xyce.bandcamp.com/track/brainfart-spandex)|
+|[![thumbnail](images/4dea4fffcdf5c6d9.png)](https://xyce.bandcamp.com/track/arc-en-ciel)|[xyce - arc en ciel](https://xyce.bandcamp.com/track/arc-en-ciel)|
+|[![thumbnail](images/4dea4fffcdf5c6d9.png)](https://xyce.bandcamp.com/track/incendie)|[xyce - incendie](https://xyce.bandcamp.com/track/incendie)|
+|[![thumbnail](images/4dea4fffcdf5c6d9.png)](https://xyce.bandcamp.com/track/une-longue-semaine)|[xyce - une longue semaine](https://xyce.bandcamp.com/track/une-longue-semaine)|
+|[![thumbnail](images/4dea4fffcdf5c6d9.png)](https://xyce.bandcamp.com/track/arbre-de-vie)|[xyce - arbre de vie](https://xyce.bandcamp.com/track/arbre-de-vie)|
+|[![thumbnail](images/4dea4fffcdf5c6d9.png)](https://xyce.bandcamp.com/track/cinquante)|[xyce - cinquante](https://xyce.bandcamp.com/track/cinquante)|
 |[![thumbnail](images/055430e91302b269.png)](https://nu11.bandcamp.com/track/cant-stop-me)|[nu11 - Can't Stop Me](https://nu11.bandcamp.com/track/cant-stop-me)|
 |[![thumbnail](images/055430e91302b269.png)](https://nu11.bandcamp.com/track/hyper-ultra-overdrive)|[nu11 - Hyper Ultra Overdrive](https://nu11.bandcamp.com/track/hyper-ultra-overdrive)|
 |[![thumbnail](images/055430e91302b269.png)](https://nu11.bandcamp.com/track/burning-hot-in-freezing-cold)|[nu11 - Burning Hot in Freezing Cold](https://nu11.bandcamp.com/track/burning-hot-in-freezing-cold)|
@@ -325,4 +345,4 @@ There are currently **313** tracks in the playlist.
 |[![thumbnail](images/dea0881517a0abb0.png)](https://pilotredsun.bandcamp.com/track/thanks)|[pilotredsun - thanks](https://pilotredsun.bandcamp.com/track/thanks)|
 
 
-Updated at **5 December 2026, 11:51:53 UTC**.
+Updated at **11 December 2026, 09:48:53 UTC**.
