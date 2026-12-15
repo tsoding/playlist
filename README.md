@@ -6,7 +6,7 @@ Subscribe to the [RSS feed](https://tsoding.github.io/playlist/rss.xml) to get n
 
 ## Tracks
 
-There are currently **333** tracks in the playlist.
+There are currently **345** tracks in the playlist.
 
 |Thumbnail|Title|
 |---|---|
@@ -319,6 +319,18 @@ There are currently **333** tracks in the playlist.
 |[![thumbnail](images/4dea4fffcdf5c6d9.png)](https://xyce.bandcamp.com/track/une-longue-semaine)|[xyce - une longue semaine](https://xyce.bandcamp.com/track/une-longue-semaine)|
 |[![thumbnail](images/4dea4fffcdf5c6d9.png)](https://xyce.bandcamp.com/track/arbre-de-vie)|[xyce - arbre de vie](https://xyce.bandcamp.com/track/arbre-de-vie)|
 |[![thumbnail](images/4dea4fffcdf5c6d9.png)](https://xyce.bandcamp.com/track/cinquante)|[xyce - cinquante](https://xyce.bandcamp.com/track/cinquante)|
+|[![thumbnail](images/c886d82eff1e986a.png)](https://xyce.bandcamp.com/track/guerre)|[xyce - guerre](https://xyce.bandcamp.com/track/guerre)|
+|[![thumbnail](images/c886d82eff1e986a.png)](https://xyce.bandcamp.com/track/yogourt)|[xyce - yogourt](https://xyce.bandcamp.com/track/yogourt)|
+|[![thumbnail](images/c886d82eff1e986a.png)](https://xyce.bandcamp.com/track/dix)|[xyce - dix](https://xyce.bandcamp.com/track/dix)|
+|[![thumbnail](images/c886d82eff1e986a.png)](https://xyce.bandcamp.com/track/demise)|[xyce - demise](https://xyce.bandcamp.com/track/demise)|
+|[![thumbnail](images/c886d82eff1e986a.png)](https://xyce.bandcamp.com/track/morse)|[xyce - morse](https://xyce.bandcamp.com/track/morse)|
+|[![thumbnail](images/c886d82eff1e986a.png)](https://xyce.bandcamp.com/track/de-funk)|[xyce - de funk](https://xyce.bandcamp.com/track/de-funk)|
+|[![thumbnail](images/c886d82eff1e986a.png)](https://xyce.bandcamp.com/track/tons-dautomne)|[xyce - tons dautomne](https://xyce.bandcamp.com/track/tons-dautomne)|
+|[![thumbnail](images/c886d82eff1e986a.png)](https://xyce.bandcamp.com/track/perle)|[xyce - perle](https://xyce.bandcamp.com/track/perle)|
+|[![thumbnail](images/c886d82eff1e986a.png)](https://xyce.bandcamp.com/track/rymdkraft-dolphs-aerobics-remix)|[xyce - dolph's aerobics (remix)](https://xyce.bandcamp.com/track/rymdkraft-dolphs-aerobics-remix)|
+|[![thumbnail](images/c886d82eff1e986a.png)](https://xyce.bandcamp.com/track/beaucoup)|[xyce - beaucoup](https://xyce.bandcamp.com/track/beaucoup)|
+|[![thumbnail](images/c886d82eff1e986a.png)](https://xyce.bandcamp.com/track/bonjour)|[xyce - bonjour](https://xyce.bandcamp.com/track/bonjour)|
+|[![thumbnail](images/c886d82eff1e986a.png)](https://xyce.bandcamp.com/track/lore)|[xyce - lore](https://xyce.bandcamp.com/track/lore)|
 |[![thumbnail](images/055430e91302b269.png)](https://nu11.bandcamp.com/track/cant-stop-me)|[nu11 - Can't Stop Me](https://nu11.bandcamp.com/track/cant-stop-me)|
 |[![thumbnail](images/055430e91302b269.png)](https://nu11.bandcamp.com/track/hyper-ultra-overdrive)|[nu11 - Hyper Ultra Overdrive](https://nu11.bandcamp.com/track/hyper-ultra-overdrive)|
 |[![thumbnail](images/055430e91302b269.png)](https://nu11.bandcamp.com/track/burning-hot-in-freezing-cold)|[nu11 - Burning Hot in Freezing Cold](https://nu11.bandcamp.com/track/burning-hot-in-freezing-cold)|
@@ -345,4 +357,4 @@ There are currently **333** tracks in the playlist.
 |[![thumbnail](images/dea0881517a0abb0.png)](https://pilotredsun.bandcamp.com/track/thanks)|[pilotredsun - thanks](https://pilotredsun.bandcamp.com/track/thanks)|
 
 
-Updated at **11 December 2026, 09:48:53 UTC**.
+Updated at **15 December 2026, 09:53:22 UTC**.
