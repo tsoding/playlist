@@ -6,7 +6,7 @@ Subscribe to the [RSS feed](https://tsoding.github.io/playlist/rss.xml) to get n
 
 ## Tracks
 
-There are currently **345** tracks in the playlist.
+There are currently **348** tracks in the playlist.
 
 |Thumbnail|Title|
 |---|---|
@@ -331,6 +331,9 @@ There are currently **345** tracks in the playlist.
 |[![thumbnail](images/c886d82eff1e986a.png)](https://xyce.bandcamp.com/track/beaucoup)|[xyce - beaucoup](https://xyce.bandcamp.com/track/beaucoup)|
 |[![thumbnail](images/c886d82eff1e986a.png)](https://xyce.bandcamp.com/track/bonjour)|[xyce - bonjour](https://xyce.bandcamp.com/track/bonjour)|
 |[![thumbnail](images/c886d82eff1e986a.png)](https://xyce.bandcamp.com/track/lore)|[xyce - lore](https://xyce.bandcamp.com/track/lore)|
+|[![thumbnail](images/95e183fb5a177997.png)](https://karlbmusic.bandcamp.com/track/all-that-fuss)|[Karl Brueggemann - All That Fuss](https://karlbmusic.bandcamp.com/track/all-that-fuss)|
+|[![thumbnail](images/95e183fb5a177997.png)](https://karlbmusic.bandcamp.com/track/chromosphere)|[Karl Brueggemann - Chromosphere](https://karlbmusic.bandcamp.com/track/chromosphere)|
+|[![thumbnail](images/95e183fb5a177997.png)](https://karlbmusic.bandcamp.com/track/epicenter)|[Karl Brueggemann - Epicenter](https://karlbmusic.bandcamp.com/track/epicenter)|
 |[![thumbnail](images/055430e91302b269.png)](https://nu11.bandcamp.com/track/cant-stop-me)|[nu11 - Can't Stop Me](https://nu11.bandcamp.com/track/cant-stop-me)|
 |[![thumbnail](images/055430e91302b269.png)](https://nu11.bandcamp.com/track/hyper-ultra-overdrive)|[nu11 - Hyper Ultra Overdrive](https://nu11.bandcamp.com/track/hyper-ultra-overdrive)|
 |[![thumbnail](images/055430e91302b269.png)](https://nu11.bandcamp.com/track/burning-hot-in-freezing-cold)|[nu11 - Burning Hot in Freezing Cold](https://nu11.bandcamp.com/track/burning-hot-in-freezing-cold)|
@@ -357,4 +360,4 @@ There are currently **345** tracks in the playlist.
 |[![thumbnail](images/dea0881517a0abb0.png)](https://pilotredsun.bandcamp.com/track/thanks)|[pilotredsun - thanks](https://pilotredsun.bandcamp.com/track/thanks)|
 
 
-Updated at **15 December 2026, 09:53:22 UTC**.
+Updated at **24 December 2026, 17:37:53 UTC**.
