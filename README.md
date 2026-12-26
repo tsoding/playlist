@@ -6,7 +6,7 @@ Subscribe to the [RSS feed](https://tsoding.github.io/playlist/rss.xml) to get n
 
 ## Tracks
 
-There are currently **350** tracks in the playlist.
+There are currently **351** tracks in the playlist.
 
 |Thumbnail|Title|
 |---|---|
@@ -253,6 +253,7 @@ There are currently **350** tracks in the playlist.
 |[![thumbnail](images/3f2a783644051498.png)](https://breakbeatheartbeat.bandcamp.com/track/underground)|[Breakbeat Heartbeat - Underground](https://breakbeatheartbeat.bandcamp.com/track/underground)|
 |[![thumbnail](images/3f2a783644051498.png)](https://breakbeatheartbeat.bandcamp.com/track/elsa)|[Breakbeat Heartbeat - Elsa](https://breakbeatheartbeat.bandcamp.com/track/elsa)|
 |[![thumbnail](images/d249a925b43c29a1.png)](https://beatshobon.bandcamp.com/album/to-my-biggest-fan)|[beat_shobon - To My Biggest Fan (feat. Kasane Teto)](https://beatshobon.bandcamp.com/album/to-my-biggest-fan)|
+|[![thumbnail](images/9fd70e4567361f52.png)](https://beatshobon.bandcamp.com/album/so-sorry-not-sorry)|[beat_shobon - (So) Sorry, (Not) Sorry (feat. Hatsune Miku)](https://beatshobon.bandcamp.com/album/so-sorry-not-sorry)|
 |[![thumbnail](images/80ffb42053aa8cf6.png)](https://breakbeatheartbeat.bandcamp.com/track/you-were-my-friend)|[Breakbeat Heartbeat - You Were My Friend](https://breakbeatheartbeat.bandcamp.com/track/you-were-my-friend)|
 |[![thumbnail](images/80ffb42053aa8cf6.png)](https://breakbeatheartbeat.bandcamp.com/track/ice-cream)|[Breakbeat Heartbeat - Ice Cream](https://breakbeatheartbeat.bandcamp.com/track/ice-cream)|
 |[![thumbnail](images/80ffb42053aa8cf6.png)](https://breakbeatheartbeat.bandcamp.com/track/constellations)|[Breakbeat Heartbeat - Constellations](https://breakbeatheartbeat.bandcamp.com/track/constellations)|
@@ -362,4 +363,4 @@ There are currently **350** tracks in the playlist.
 |[![thumbnail](images/dea0881517a0abb0.png)](https://pilotredsun.bandcamp.com/track/thanks)|[pilotredsun - thanks](https://pilotredsun.bandcamp.com/track/thanks)|
 
 
-Updated at **24 December 2026, 20:06:07 UTC**.
+Updated at **26 December 2026, 12:14:19 UTC**.
