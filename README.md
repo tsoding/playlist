@@ -6,7 +6,7 @@ Subscribe to the [RSS feed](https://tsoding.github.io/playlist/rss.xml) to get n
 
 ## Tracks
 
-There are currently **351** tracks in the playlist.
+There are currently **354** tracks in the playlist.
 
 |Thumbnail|Title|
 |---|---|
@@ -253,6 +253,7 @@ There are currently **351** tracks in the playlist.
 |[![thumbnail](images/3f2a783644051498.png)](https://breakbeatheartbeat.bandcamp.com/track/underground)|[Breakbeat Heartbeat - Underground](https://breakbeatheartbeat.bandcamp.com/track/underground)|
 |[![thumbnail](images/3f2a783644051498.png)](https://breakbeatheartbeat.bandcamp.com/track/elsa)|[Breakbeat Heartbeat - Elsa](https://breakbeatheartbeat.bandcamp.com/track/elsa)|
 |[![thumbnail](images/d249a925b43c29a1.png)](https://beatshobon.bandcamp.com/album/to-my-biggest-fan)|[beat_shobon - To My Biggest Fan (feat. Kasane Teto)](https://beatshobon.bandcamp.com/album/to-my-biggest-fan)|
+|[![thumbnail](images/80414acf1d791551.png)](https://beatshobon.bandcamp.com/album/soul-powered-vocalist)|[beat_shobon - Soul-Powered Vocalist (feat. Hatsune Miku)](https://beatshobon.bandcamp.com/album/soul-powered-vocalist)|
 |[![thumbnail](images/9fd70e4567361f52.png)](https://beatshobon.bandcamp.com/album/so-sorry-not-sorry)|[beat_shobon - (So) Sorry, (Not) Sorry (feat. Hatsune Miku)](https://beatshobon.bandcamp.com/album/so-sorry-not-sorry)|
 |[![thumbnail](images/80ffb42053aa8cf6.png)](https://breakbeatheartbeat.bandcamp.com/track/you-were-my-friend)|[Breakbeat Heartbeat - You Were My Friend](https://breakbeatheartbeat.bandcamp.com/track/you-were-my-friend)|
 |[![thumbnail](images/80ffb42053aa8cf6.png)](https://breakbeatheartbeat.bandcamp.com/track/ice-cream)|[Breakbeat Heartbeat - Ice Cream](https://breakbeatheartbeat.bandcamp.com/track/ice-cream)|
@@ -337,6 +338,8 @@ There are currently **351** tracks in the playlist.
 |[![thumbnail](images/95e183fb5a177997.png)](https://karlbmusic.bandcamp.com/track/epicenter)|[Karl Brueggemann - Epicenter](https://karlbmusic.bandcamp.com/track/epicenter)|
 |[![thumbnail](images/1d70829b5de1451c.png)](https://pedipanol.bandcamp.com/track/spaceship)|[pedipanol - Xermatt Redux - Spaceship](https://pedipanol.bandcamp.com/track/spaceship)|
 |[![thumbnail](images/1d70829b5de1451c.png)](https://pedipanol.bandcamp.com/track/friends)|[pedipanol - Xermatt Redux - Friends](https://pedipanol.bandcamp.com/track/friends)|
+|[![thumbnail](images/8e06c5864c6a04d9.png)](https://beatshobon.bandcamp.com/album/trying)|[beat_shobon - trying (feat. Hatsune Miku)](https://beatshobon.bandcamp.com/album/trying)|
+|[![thumbnail](images/5df75ac1ffea16ad.png)](https://beatshobon.bandcamp.com/album/i-o-u)|[beat_shobon - I O U (feat. Hatsune Miku)](https://beatshobon.bandcamp.com/album/i-o-u)|
 |[![thumbnail](images/055430e91302b269.png)](https://nu11.bandcamp.com/track/cant-stop-me)|[nu11 - Can't Stop Me](https://nu11.bandcamp.com/track/cant-stop-me)|
 |[![thumbnail](images/055430e91302b269.png)](https://nu11.bandcamp.com/track/hyper-ultra-overdrive)|[nu11 - Hyper Ultra Overdrive](https://nu11.bandcamp.com/track/hyper-ultra-overdrive)|
 |[![thumbnail](images/055430e91302b269.png)](https://nu11.bandcamp.com/track/burning-hot-in-freezing-cold)|[nu11 - Burning Hot in Freezing Cold](https://nu11.bandcamp.com/track/burning-hot-in-freezing-cold)|
@@ -363,4 +366,4 @@ There are currently **351** tracks in the playlist.
 |[![thumbnail](images/dea0881517a0abb0.png)](https://pilotredsun.bandcamp.com/track/thanks)|[pilotredsun - thanks](https://pilotredsun.bandcamp.com/track/thanks)|
 
 
-Updated at **26 December 2026, 16:38:36 UTC**.
+Updated at **28 December 2026, 13:52:17 UTC**.
